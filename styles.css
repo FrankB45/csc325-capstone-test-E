@@ -1,0 +1,59 @@
+:root {
+  color-scheme: dark;
+  --ink: #e8e2d5; --paper: #1c1c1a; --well: #121311; --line: #514e44;
+  --dim: #bbb5a6; --rust: #d89a80; --link: #eac292;
+  --type: "Courier New", Courier, monospace;
+  --screen: Verdana, Tahoma, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { background: #10110f; color: var(--ink); }
+body {
+  margin: 0; padding: 20px 12px 32px;
+  font: 14px/1.6 var(--screen);
+  background: repeating-linear-gradient(135deg,#131412 0 2px,#111210 2px 5px);
+  min-height: 100vh;
+}
+h1,h2,h3,p,figure,dl,dd { margin: 0; }
+h1,h2,h3 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; line-height: 1.16; }
+h1 { font-size: 30px; } h2 { font-size: 24px; } h3 { font-size: 19px; }
+a { color: var(--link); text-underline-offset: 3px; }
+a:hover { color: #fff1cf; }
+button,input,textarea,select { font: inherit; color: var(--ink); }
+button,summary { cursor: pointer; }
+button { border: 1px solid #6a6252; border-bottom-color:#38342e; padding:5px 10px; color:#eee7d7; background:#34332c; font: bold 12px/1.5 var(--screen); }
+button:hover, button[aria-pressed=true] { background:#514239; }
+:focus-visible { outline: 2px solid #f5c87a; outline-offset: 3px; }
+.skip { position:absolute; z-index:5; top:-100px; left:12px; padding:7px; background:#121211; } .skip:focus {top:6px;}
+.frame { margin:auto; max-width: 1000px; background: var(--paper); border: 1px solid #666052; box-shadow: 0 6px 24px #050505; }
+.mast { position:relative; isolation:isolate; display:flex; align-items:end; min-height:95px; background:#22221f; padding:18px 26px; border-bottom:3px solid #734835; }
+.mast a { display:inline-block; color:#e3dbca; text-decoration:none; }
+.agency { display:block; font: bold small-caps 40px/1 Georgia,serif; letter-spacing:-1.5px; text-shadow:1px 2px #080808; }
+.trade { display:block; font: 11px/1.8 var(--type); text-transform:uppercase; letter-spacing:.18em; }
+.tabs { display:flex; align-items:stretch; flex-wrap:wrap; background:linear-gradient(#383833,#262723); border-block:1px solid #514e45; padding:0 12px; }
+.tabs a { color:#d8d3c4; text-decoration:none; font:bold 12px/1.4 Tahoma,Verdana,sans-serif; border-right:1px solid #46443b; padding:9px 13px; }
+.tabs a:hover, .tabs [aria-current] { background:#181916; color:#f8d7aa; text-decoration:underline; }
+.tabs [aria-current] { box-shadow:inset 0 -2px #b98266; }
+.tools { margin-left:auto; align-self:center; padding:3px; }
+.tools button { font: 11px/1.4 var(--type); }
+.pathbar,.foot,.ref,.tag,.meta,.folio-date,.author,.reel-id,figcaption,.entry-date { font: 12px/1.5 var(--type); }
+.pathbar { background:#151613; border-bottom:1px solid #424337; padding:6px 20px; color:#c3bdac; overflow-wrap:anywhere; }
+.workspace { padding:20px clamp(15px,3.2vw,34px) 32px; }
+main {min-width:0;}
+.title { margin:0 0 18px; border-bottom:1px solid var(--line); padding-bottom:13px; }
+.title p { margin:8px 0 0; color:var(--dim); max-width:70ch; }
+.foot { padding:9px 18px; border-top:1px solid var(--line); display:flex; justify-content:space-between; gap:8px 20px; flex-wrap:wrap; color:#b8b3a4; background:#181916; }
+.panel {padding:12px; border:1px solid var(--line); background:#22231e;}
+.folder-list {border-top:1px solid #645f50;}
+.folder { display:flex; align-items:center; gap:13px; color:var(--ink); background:#20211e; padding:12px; border-bottom:1px solid #504e43; text-decoration:none; }
+.folder:nth-child(even) {background:#252521;}
+.folder:hover {background:#302c25; color:white;}
+.folder:hover .file-name {text-decoration:underline;}
+.reel-id {color:#dbb196; white-space:nowrap;}
+.file-name {display:block; font:bold 19px/1.2 Georgia,serif;color:#f1e9d7;}
+.caption {display:block;color:var(--dim);margin-top:4px;font-size:12px;}
+.scan {display:block;max-width:100%;width:100%;object-fit:cover;}
+.section-label {margin:14px 0 8px; font:bold 12px/1.4 var(--type); letter-spacing:.07em; text-transform:uppercase; color:#d6c8ad;}
+summary {color:var(--link); padding:4px 0; } details p {margin:7px 0;}
+.block-link {display:inline-block;margin-top:12px;}
+@media(max-width:650px){body{padding:0;} .frame{border-inline:0;} .tabs{padding:0;} .tabs a{padding:8px 9px;} .mast{padding:17px;} .workspace{padding:16px;} .tools{margin-left:0;} }
