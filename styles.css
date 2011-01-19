@@ -71,3 +71,8 @@ summary {color:var(--link); padding:4px 0; } details p {margin:7px 0;}
 .entry h2 {font-size:22px;} .entry p {margin:9px 0;max-width:75ch;}
 .entry-date {color:var(--dim);} .author{color:#e5c8a7;}
 .filters {display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:12px 0;} .filters output {font:12px var(--type);margin-left:8px;}
+
+.docket .folder.has-scan { display:grid; grid-template-columns:minmax(124px,.36fr) minmax(0,1fr); align-items:center; padding:8px 12px 8px 8px; gap:17px; }
+.folder .scan { height:88px; border:1px solid #655e4d; filter:contrast(1.05); }
+.folder .reel-id { display:block; margin:0 0 4px; }
+@media(max-width:510px){ .docket .folder.has-scan{grid-template-columns:92px minmax(0,1fr);gap:10px;} .folder .scan{height:78px;} }
