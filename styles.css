@@ -76,3 +76,13 @@ summary {color:var(--link); padding:4px 0; } details p {margin:7px 0;}
 .folder .scan { height:88px; border:1px solid #655e4d; filter:contrast(1.05); }
 .folder .reel-id { display:block; margin:0 0 4px; }
 @media(max-width:510px){ .docket .folder.has-scan{grid-template-columns:92px minmax(0,1fr);gap:10px;} .folder .scan{height:78px;} }
+
+.profile {display:grid;grid-template-columns:minmax(180px,30%) minmax(0,1fr);align-items:start;gap:22px;margin:21px 0 28px;border-top:1px solid var(--line);padding-top:16px;}
+.profile.no-art {grid-template-columns:1fr;}
+.profile figure {background:#c5bcaa;color:#28241f;padding:6px 6px 3px;}
+.profile .scan {aspect-ratio: .84;object-position:50% 36%;}
+.profile figcaption {padding:4px 3px 1px;font-size:11px;}
+.profile .meta {color:var(--rust);} .profile h2 {margin:5px 0;} .profile p {max-width:65ch;margin:9px 0 13px;}
+.profile dl {display:grid;grid-template-columns:auto 1fr;gap:7px 15px;border-top:1px dotted var(--line);padding-top:10px;}
+.profile dt{font:bold 12px/1.7 var(--type);color:#d0bea3;}
+@media(max-width:600px){.profile{grid-template-columns:1fr;} .profile figure{max-width:295px;}}
