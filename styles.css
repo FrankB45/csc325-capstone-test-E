@@ -96,3 +96,14 @@ summary {color:var(--link); padding:4px 0; } details p {margin:7px 0;}
 .trace h2 {font:bold 13px/1.8 var(--type);color:#c7bcaa;text-transform:uppercase;}
 .trace p {max-width:72ch;}
 @media(max-width:470px){.evidence{grid-template-columns:78px minmax(0,1fr);gap:10px;}}
+
+.slip {display:grid;grid-template-columns:1.1fr 1fr;gap:16px;align-items:start;}
+.slip form,.receipt {padding:16px;background:#22231e;border:1px solid var(--line);}
+.slip label {display:block;font-weight:bold;margin:0 0 13px;}
+.slip :is(input,select,textarea) {color:#171b17;background:#d1cec0;display:block;width:100%;margin-top:4px;border:2px inset #68695e;padding:5px 6px;font:14px/1.4 var(--type);}
+.slip textarea{resize:vertical;min-height:75px;} .form-actions {display:flex;flex-wrap:wrap;gap:8px;}
+.receipt {background:#ccc7b6;color:#2c2820;border-top:5px solid #726550;}
+.receipt h2,.receipt h3 {margin:6px 0 10px;} .receipt output {display:block;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.55 var(--type);}
+.receipt a{color:#613a24;} .receipt button{color:#ece7d9;} .pin-list{padding-left:20px;}
+.pin-list li{margin-bottom:5px;} #bring {margin:14px 0;} .receipt h3{border-top:1px dotted #807b6f;padding-top:12px;}
+@media(max-width:650px){.slip{grid-template-columns:1fr;}}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work slip | Finders Keepers Investigations</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="slip.js" defer></script>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<div class="frame"><header>
+  <div class="mast"><a href="index.html"><span class="agency">Finders Keepers</span><span class="trade">Private investigations</span></a></div>
+  <nav aria-label="Agency intranet" class="tabs"><a href="index.html">Docket</a> <a href="case-file.html">Case files</a> <a href="about.html">About</a> <a href="blog.html">Field blog</a> <a href="brief.html" aria-current="page">Work slip</a></nav>
+</header>
+<div class="pathbar">Office server &nbsp;/&nbsp; archive &nbsp;/&nbsp; brief.html</div>
+<div class="workspace">
+<main id="main"><header class="title"><h1>Working slip</h1><p>A working copy for a single question. Write what you observed separately from what you think it means. The draft lasts for this visit and stays on this device.</p></header><div class="slip"><form id="slip-form">
+<label>Inquiry type<select name="kind"><option>Lost property</option><option>Record check</option><option>Open question</option></select></label>
+<label>Question<textarea name="question" required maxlength="600"></textarea></label>
+<label>Observation<input name="observation" maxlength="500"></label>
+<label>Inference <small>(optional)</small><input name="inference" maxlength="500"></label>
+<div class="form-actions"><button class="primary" type="submit">Prepare slip</button><button id="sample" type="button">Use cinema example</button></div></form>
+<section class="receipt"><span class="meta">Office copy</span><h2>Prepared slip</h2><output id="slip-output" aria-live="polite">Awaiting a question.</output></section></div></main></div>
+<footer class="foot"><span>Finders Keepers · Unofficial fiction archive</span><span>File copy revised <time datetime="2014-12-02">2014-12-02</time></span></footer>
+</div></body>
+</html>
