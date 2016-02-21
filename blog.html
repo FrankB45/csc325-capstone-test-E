@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Field blog | Finders Keepers Investigations</title>
   <link rel="stylesheet" href="styles.css">
-
+  <script src="blog.js" defer></script>
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
 <div class="frame"><header>
@@ -14,7 +14,11 @@
 </header>
 <div class="pathbar">Office server &nbsp;/&nbsp; archive &nbsp;/&nbsp; blog.html</div>
 <div class="workspace">
-<main id="main"><header class="title"><h1>Desk log</h1><p>After-hours entries by Hodges and Gibney. Original desk stories imagined for the trilogy.</p></header><article class="entry" id="empty-field" data-author="Holly">
+<main id="main"><header class="title"><h1>Desk log</h1><p>After-hours entries by Hodges and Gibney. Original desk stories imagined for the trilogy.</p></header><div class="filters" role="group" aria-label="Filter entries by writer">
+<button data-writer="All" aria-pressed="true" type="button">Everyone</button>
+<button data-writer="Holly" aria-pressed="false" type="button">Holly</button>
+<button data-writer="Bill" aria-pressed="false" type="button">Bill</button>
+<output id="post-count" aria-live="polite">3 entries</output></div><article class="entry" id="empty-field" data-author="Holly">
 <div class="entry-top"><span class="entry-date"><time datetime="2016-02-08">2016-02-08</time> &nbsp; / &nbsp; FK–03</span><span class="author">Filed by Holly</span></div><div class="body">
 <h2>A field I left empty</h2><p>I made a form with a space for the device, a space for the witness, and a space for what happened next. I thought that would be enough.</p><details><summary>Open log entry</summary><p>Later I sat with the form and a cup of tea that had gone cold. I kept wanting the last space to explain the first two. I changed the heading to “What I still need to ask.” That version finally earned its place in the file.</p>
 <a href="case-file.html#ward">Return to End of Watch →</a></details></div></article><article class="entry" id="pencil-mark" data-author="Bill">
@@ -24,6 +28,6 @@
 <div class="entry-top"><span class="entry-date"><time datetime="2010-12-06">2010-12-06</time> &nbsp; / &nbsp; FK–01</span><span class="author">Filed by Holly</span></div><div class="body">
 <h2>Two lines for one envelope</h2><p>When I made the first copy of Bill’s notes, I gave the sender an entire page and the recipient one narrow margin. That was a mistake.</p><details><summary>Open log entry</summary><p>Bill drew a little box around the moment the mail arrived. By then he had already made coffee and put a clean cup away. Those things mattered to him. I gave him half the page back. Now there is room for what the envelope interrupted.</p>
 <a href="case-file.html#mercedes">Return to Mr. Mercedes →</a></details></div></article></main></div>
-<footer class="foot"><span>Finders Keepers · Unofficial fiction archive</span><span>File copy revised <time datetime="2016-02-08">2016-02-08</time></span></footer>
+<footer class="foot"><span>Finders Keepers · Unofficial fiction archive</span><span>File copy revised <time datetime="2016-02-21">2016-02-21</time></span></footer>
 </div></body>
 </html>
