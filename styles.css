@@ -107,3 +107,8 @@ summary {color:var(--link); padding:4px 0; } details p {margin:7px 0;}
 .receipt a{color:#613a24;} .receipt button{color:#ece7d9;} .pin-list{padding-left:20px;}
 .pin-list li{margin-bottom:5px;} #bring {margin:14px 0;} .receipt h3{border-top:1px dotted #807b6f;padding-top:12px;}
 @media(max-width:650px){.slip{grid-template-columns:1fr;}}
+
+.quiet .scan,.quiet .illustration,.quiet .banner-image {display:none;}
+.quiet .docket .folder,.quiet .profile,.quiet .evidence {display:block;}
+.quiet .mast {min-height:0;padding-block:12px;}
+.quiet .agency{font-size:26px;}
