@@ -112,3 +112,11 @@ summary {color:var(--link); padding:4px 0; } details p {margin:7px 0;}
 .quiet .docket .folder,.quiet .profile,.quiet .evidence {display:block;}
 .quiet .mast {min-height:0;padding-block:12px;}
 .quiet .agency{font-size:26px;}
+
+@media print {
+  :root{color-scheme:light;--ink:black;--dim:#333;--link:black;}
+  body,.frame,.workspace,.entry,.case-sheet,.receipt,.docket .folder,.evidence {background:white;color:black;box-shadow:none;border-color:#777;}
+  .tabs,.skip,.pathbar,.filters,button,.banner-image,.form-actions,.slip form,.filing{display:none!important;}
+  .slip,.workspace{display:block!important;} .mast {background:white;min-height:0!important;padding:5px;} .agency,.trade,.folder .file-name{color:black;text-shadow:none;}
+  .case-sheet,.evidence,.entry{break-inside:avoid;} .foot{background:white;color:#444;}
+}
