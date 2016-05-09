@@ -41,4 +41,53 @@ toggle.addEventListener('click', () => {
 });
 renderQuiet();
 
-saveDesk();
+const objects = new Map([
+  ['letter', 'The letter · Mr. Mercedes'],
+  ['leaf', 'The notebooks · Finders Keepers'],
+  ['fish', 'The handheld · End of Watch']
+]);
+const incoming = carryOnLinks && deskParams.has('pins')
+  ? deskParams.get('pins').split(',')
+  : deskState.pins;
+const pinned = new Set(Array.isArray(incoming) ? incoming.filter(id => objects.has(id)) : []);
+const pinControls = document.querySelectorAll('[data-pin]');
+const pinList = document.getElementById('pin-list');
+
+function renderPins() {
+  for (const button of pinControls) {
+    const selected = pinned.has(button.dataset.pin);
+    button.setAttribute('aria-pressed', String(selected));
+    button.textContent = selected ? 'Unpin from work slip' : 'Pin to work slip';
+  }
+  if (pinList) {
+    pinList.replaceChildren();
+    document.getElementById('pin-empty').hidden = pinned.size > 0;
+    for (const id of pinned) {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = 'case-file.html#obj-' + id;
+      link.textContent = objects.get(id);
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.textContent = 'Remove';
+      remove.setAttribute('aria-label', 'Remove ' + objects.get(id));
+      remove.addEventListener('click', () => {
+        changePin(id);
+        (pinList.querySelector('button') || document.querySelector('#slip-form button')).focus();
+      });
+      item.append(link, ' ', remove);
+      pinList.append(item);
+    }
+  }
+  deskState.pins = [...pinned];
+  saveDesk();
+}
+function changePin(id) {
+  if (pinned.has(id)) pinned.delete(id);
+  else pinned.add(id);
+  renderPins();
+}
+for (const button of pinControls) {
+  button.addEventListener('click', () => changePin(button.dataset.pin));
+}
+renderPins();
