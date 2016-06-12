@@ -22,4 +22,13 @@ form.addEventListener('submit', event => {
   if (observation.value.trim()) lines.push('', 'Observed', observation.value.trim());
   if (inference.value.trim()) lines.push('', 'Inferred', inference.value.trim());
   output.textContent = lines.join('\n');
+  const packingNotes = {
+    'Lost property': 'Bring the last handoff record and a detail that identifies the object.',
+    'Record check': 'Bring the earliest available copy and a note of where it came from.',
+    'Open question': 'Bring your timeline and circle the last thing you know firsthand.'
+  };
+  document.getElementById('bring').textContent = packingNotes[kind.value];
+  document.getElementById('print-slip').hidden = false;
 });
+
+document.getElementById('print-slip').addEventListener('click', () => window.print());
