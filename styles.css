@@ -120,3 +120,23 @@ summary {color:var(--link); padding:4px 0; } details p {margin:7px 0;}
   .slip,.workspace{display:block!important;} .mast {background:white;min-height:0!important;padding:5px;} .agency,.trade,.folder .file-name{color:black;text-shadow:none;}
   .case-sheet,.evidence,.entry{break-inside:avoid;} .foot{background:white;color:#444;}
 }
+
+.mast.has-banner { min-height:196px; background:#131410; padding:22px 29px; }
+.has-banner .banner-image {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;z-index:-1;}
+.has-banner .agency {font-size:clamp(38px,6.1vw,66px);letter-spacing:-.052em;color:#e2dac9;text-shadow:1px 2px 1px #080908;}
+.has-banner .trade {color:#d0bea1;text-shadow:0 1px 2px black;}
+.workspace.filed {display:grid;grid-template-columns:158px minmax(0,1fr);gap:22px;align-items:start;}
+.filing {background:#171916;border:1px solid #44473c;padding:10px 9px 14px;font:12px/1.5 var(--type);}
+.filing h2 {font:bold 12px/1.5 var(--type);padding-bottom:7px;border-bottom:1px solid var(--line);text-transform:uppercase;color:#b6b39f;letter-spacing:.05em;}
+.filing ul {list-style:none;padding:0 0 0 10px;margin:10px 0 0 3px;border-left:1px dotted #777665;}
+.filing li {margin:9px 0;position:relative;}
+.filing li::before {content:"";position:absolute;width:6px;left:-10px;top:.7em;border-top:1px dotted #777665;}
+.filing a {font-size:12px;} .filing p {margin:18px 0 0;color:#b5af9d;font-size:11px;}
+.docket .file-name {font-size:20px;}
+.docket .folder.has-scan {grid-template-columns:minmax(125px,.48fr) minmax(0,1fr);}
+.docket .folder .scan {height:88px;}
+.lognote {border-left:3px solid #915b44;background:#24231f;margin-top:17px;padding:8px 12px;color:#d2c6b4;font:13px/1.6 var(--type);}
+@media(max-width:770px){.workspace.filed{grid-template-columns:1fr;} .filing{display:none;} .mast.has-banner{min-height:142px;} }
+@media(max-width:480px){.docket .folder.has-scan{grid-template-columns:92px minmax(0,1fr);} .docket .file-name{font-size:16px;}}
+.quiet .docket .folder.has-scan {display:block;}
+.quiet .mast.has-banner {min-height:0;padding-block:12px;}
