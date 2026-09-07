@@ -59,3 +59,10 @@ footer { margin-top: 48px; border-top: 1px solid var(--line); }
 .service { padding: 20px; background: var(--linen); border-top: 3px solid var(--pine); }
 .service h3 { margin-bottom: 9px; }
 .service p, .bio p, .post p, .file-note p { color: var(--muted); }
+
+.bios { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(18px,4vw,52px); }
+.bio { border-top: 1px solid var(--line); padding-top: 14px; }
+.bio .meta { display: block; margin-bottom: 7px; color: var(--ochre); }
+.bio p { margin-top: 10px; max-width: 51ch; }
+.bio img { display: block; width: 100%; height: auto; aspect-ratio: 1.42; object-fit: cover; object-position: 50% 35%; margin-bottom: 16px; }
+@media (max-width: 650px) { .bios { grid-template-columns: 1fr; gap: 30px; } }
