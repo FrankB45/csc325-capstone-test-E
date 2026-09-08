@@ -71,3 +71,13 @@ summary { font-weight: 700; }
 .case-copy p { font: 17px/1.64 Georgia,serif; }
 .source { font: 12px/1.6 var(--mono); margin-top: 12px; }
 .case-sheet .question { font: 700 clamp(19px,2vw,28px)/1.2 var(--sans); letter-spacing: -.035em; }
+
+.entry { display: grid; grid-template-columns: 110px minmax(0,1fr); gap: 15px; border-top: 1px solid var(--ink); padding: 22px 0; }
+.entry h2 { font-size: clamp(25px,3.1vw,44px); }
+.entry .author { display: block; color: var(--blue); margin-top: 7px; }
+.entry .body { max-width: 66ch; }
+.entry .body p { margin: 10px 0; font: 17px/1.65 Georgia,serif; }
+.entry details { padding: 5px 0; }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 24px 0; }
+.filters output { margin-left: 8px; font: 12px var(--mono); }
+@media(max-width:620px){ .entry { grid-template-columns: 1fr; gap: 8px; } .entry .author {display:inline-block; margin:0 0 0 10px;} }
