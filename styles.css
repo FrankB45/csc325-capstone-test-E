@@ -81,3 +81,11 @@ summary { font-weight: 700; }
 .filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 24px 0; }
 .filters output { margin-left: 8px; font: 12px var(--mono); }
 @media(max-width:620px){ .entry { grid-template-columns: 1fr; gap: 8px; } .entry .author {display:inline-block; margin:0 0 0 10px;} }
+
+.folder-list.has-art { grid-template-columns: repeat(auto-fit,minmax(min(225px,100%),1fr)); gap: clamp(12px,1.5vw,22px); }
+.folder-main.with-art { padding: 0; overflow: hidden; }
+.folder .print { height: clamp(220px,29vw,420px); border-bottom: 1px solid var(--ink); }
+.folder-foot { padding: 12px 14px 15px; }
+.folder-list.single .folder { max-width: 660px; }
+.folder-list.single .print { object-position: 50% 56%; }
+@media (max-width: 650px) { .folder-list.has-art { grid-template-columns: 1fr; } .folder .print { height: 255px; } }
