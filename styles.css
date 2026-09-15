@@ -89,3 +89,15 @@ summary { font-weight: 700; }
 .folder-list.single .folder { max-width: 660px; }
 .folder-list.single .print { object-position: 50% 56%; }
 @media (max-width: 650px) { .folder-list.has-art { grid-template-columns: 1fr; } .folder .print { height: 255px; } }
+
+.profile { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1fr); gap: clamp(20px,4vw,57px); align-items: center; padding-block: 20px; border-top: 2px solid var(--ink); }
+.profile.no-art { grid-template-columns: 1fr; }
+.profile figure { border: 1px solid var(--ink); background: var(--violet); }
+.profile .print { aspect-ratio: 1.03; object-position: 50% 36%; }
+.profile figcaption { padding: 6px 12px; font: 12px var(--mono); }
+.profile.bill figure { background: var(--orange); }
+.profile h2 { margin: 10px 0; }
+.profile p { max-width: 52ch; margin: 10px 0; }
+.profile dl { display: grid; grid-template-columns: auto 1fr; gap: 9px 14px; border-top: 1px dotted var(--rule); padding-top: 12px; font-size: 14px; }
+.profile dt { font-weight: bold; }
+@media(max-width:680px){ .profile { grid-template-columns:1fr; } }
