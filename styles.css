@@ -101,3 +101,15 @@ summary { font-weight: 700; }
 .profile dl { display: grid; grid-template-columns: auto 1fr; gap: 9px 14px; border-top: 1px dotted var(--rule); padding-top: 12px; font-size: 14px; }
 .profile dt { font-weight: bold; }
 @media(max-width:680px){ .profile { grid-template-columns:1fr; } }
+
+.evidence { display: grid; grid-template-columns: minmax(115px,200px) minmax(0,1fr); align-items: center; gap: 18px; border: 1px solid var(--ink); background: var(--sheet); padding: 10px; }
+.evidence .print { height: 160px; }
+.evidence p { max-width: 56ch; margin: 7px 0; }
+.evidence button { font-size: 13px; margin-top: 6px; }
+.register { padding: 12px 0; border-block: 1px solid var(--ink); }
+.register ul { padding-left: 22px; }
+.trace { margin: 27px 0; padding: 19px; border: 1px dashed var(--ink); background: var(--sheet); }
+.trace h2 { font-size: clamp(23px,2.8vw,35px); margin-bottom: 10px; }
+.trace summary { padding: 8px 0; }
+.trace p { max-width: 68ch; padding-bottom: 8px; }
+@media(max-width:520px){ .evidence { grid-template-columns:1fr; } }
