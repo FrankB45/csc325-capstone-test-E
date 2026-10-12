@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prepare a case brief · Finders Keepers</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="brief.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap bar">
+  <a class="brand" href="index.html"><span class="glass" aria-hidden="true"></span>Finders Keepers</a>
+  <nav aria-label="Agency pages"><a href="index.html">Agency</a> <a href="about.html">About</a> <a href="case-file.html">Case file</a> <a href="blog.html">Blog</a> <a href="brief.html" aria-current="page">Case brief</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<div class="intro"><p class="kicker">Client desk · Working copy</p><h1>Prepare a case brief.</h1><p class="deck">Put the question and the last confirmed detail on one sheet. This demo builds a private working copy in this tab. Nothing is submitted to the agency.</p></div><div class="brief-layout">
+<form class="brief-form" id="brief-form">
+  <label>Inquiry type<select name="kind"><option>Lost property</option><option>Records research</option><option>Unfinished inquiry</option></select></label>
+  <label>What would you like to establish?<textarea name="question" required maxlength="800"></textarea></label>
+  <label>Last confirmed detail <span>(optional)</span><input name="detail" maxlength="220"></label>
+  <button class="cta" type="submit">Prepare working copy →</button>
+</form>
+<section class="sheet" aria-labelledby="sheet-title">
+  <span class="meta">Finders Keepers · Working copy</span><h2 id="sheet-title">Your case brief</h2>
+  <p id="output" aria-live="polite">Your prepared brief will appear here.</p></section></div>
+</main>
+<footer><div class="wrap footer"><span class="meta">Finders Keepers · Private investigations</span><span class="footnote">Unofficial fan fiction · Original demonstration cases</span></div></footer>
+</body>
+</html>

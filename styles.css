@@ -91,3 +91,13 @@ details p { margin: 8px 0; }
 .exhibit { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
 .exhibit summary { padding-top: 10px; }
 @media(max-width: 660px) { .folder-head { grid-template-columns: 1fr; } }
+
+.brief-layout { display: grid; align-items: start; grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr); gap: clamp(22px,4vw,54px); }
+.brief-form, .sheet { padding: clamp(16px,3vw,32px); border: 1px solid var(--line); }
+.brief-form label { display: block; font-weight: bold; margin: 0 0 14px; }
+.brief-form :is(select,textarea,input) { display: block; max-width: 100%; width: 100%; background: #fffcf6; border: 1px solid #859083; padding: 8px 10px; margin-top: 4px; }
+.brief-form textarea { resize: vertical; min-height: 6rem; }
+.sheet { background: var(--linen); }
+.sheet h2 { font-size: 32px; margin-bottom: 12px; }
+.sheet p { white-space: pre-wrap; overflow-wrap: anywhere; }
+@media(max-width: 710px) { .brief-layout { grid-template-columns: 1fr; } }
