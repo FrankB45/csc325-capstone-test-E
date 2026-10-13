@@ -113,3 +113,16 @@ summary { font-weight: 700; }
 .trace summary { padding: 8px 0; }
 .trace p { max-width: 68ch; padding-bottom: 8px; }
 @media(max-width:520px){ .evidence { grid-template-columns:1fr; } }
+
+.slip { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; align-items: start; }
+.slip form, .receipt { border: 1px solid var(--ink); background: var(--sheet); padding: clamp(15px,2vw,28px); }
+.slip label { display: block; font-weight: bold; margin-bottom: 12px; }
+.slip :is(select,input,textarea) { display: block; width: 100%; border: 1px solid var(--rule); background: #fbfaff; padding: 9px; margin-top: 4px; }
+.slip textarea { min-height: 5rem; resize: vertical; }
+.receipt { border-top: 6px solid var(--ink); }
+.receipt h2 { font-size: 27px; margin: 8px 0; }
+.receipt output { display: block; white-space: pre-wrap; overflow-wrap: anywhere; }
+.form-actions, .rail-tools { display: flex; gap: 8px; flex-wrap: wrap; }
+.pin-list { padding-left: 24px; }
+.pin-list li { padding: 4px; }
+@media(max-width:700px){ .slip { grid-template-columns:1fr; } }

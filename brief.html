@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work slip | Finders Keepers</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="slip.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="rail">
+  <a class="wordmark" href="index.html"><span class="monogram" aria-hidden="true">F/K</span><span class="name">Finders <span>Keepers</span></span></a>
+  <nav aria-label="Casebook"><a href="index.html">Case index</a> <a href="case-file.html">Case files</a> <a href="about.html">About</a> <a href="blog.html">Field blog</a> <a href="brief.html" aria-current="page">Work slip</a></nav>
+
+</header>
+<div class="shell">
+  <div class="breadcrumb"><span>H. Gibney / Work slip</span><span>Agency archive</span></div>
+  <main id="main"><header class="title"><h1>Work slip.</h1><p>A working copy for a single question. Write what you observed separately from what you think it means. The draft lasts for this visit and stays on this device.</p></header><div class="slip"><form id="slip-form">
+<label>Inquiry type<select name="kind"><option>Lost property</option><option>Record check</option><option>Open question</option></select></label>
+<label>Question<textarea name="question" required maxlength="600"></textarea></label>
+<label>Observation<input name="observation" maxlength="500"></label>
+<label>Inference <small>(optional)</small><input name="inference" maxlength="500"></label>
+<div class="form-actions"><button class="primary" type="submit">Prepare slip</button><button id="sample" type="button">Use cinema example</button></div></form>
+<section class="receipt"><span class="meta">Office copy</span><h2>Prepared slip</h2><output id="slip-output" aria-live="polite">Awaiting a question.</output></section></div></main>
+  <footer class="folio"><span>Finders Keepers · Unofficial Bill Hodges trilogy fan project</span><span>Holly’s working copy</span></footer>
+</div>
+</body>
+</html>
