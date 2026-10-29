@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Field blog | Finders Keepers</title>
   <link rel="stylesheet" href="styles.css">
-
+  <script src="blog.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -16,7 +16,11 @@
 </header>
 <div class="shell">
   <div class="breadcrumb"><span>H. Gibney / Field blog</span><span>Agency archive</span></div>
-  <main id="main"><header class="title"><h1>Field blog.</h1><p>A few things we noticed after the official notes were typed. These are original desk stories imagined for the casebook.</p></header><article class="entry" id="empty-field" data-author="Holly">
+  <main id="main"><header class="title"><h1>Field blog.</h1><p>A few things we noticed after the official notes were typed. These are original desk stories imagined for the casebook.</p></header><div class="filters" role="group" aria-label="Filter entries by writer">
+<button data-writer="All" aria-pressed="true" type="button">Everyone</button>
+<button data-writer="Holly" aria-pressed="false" type="button">Holly</button>
+<button data-writer="Bill" aria-pressed="false" type="button">Bill</button>
+<output id="post-count" aria-live="polite">3 entries</output></div><article class="entry" id="empty-field" data-author="Holly">
 <div><span class="folio-date">FK–03</span><span class="author">Holly</span></div><div class="body">
 <h2>A field I left empty</h2><p>I made a form with a space for the device, a space for the witness, and a space for what happened next. I thought that would be enough.</p><details><summary>Read desk entry</summary><p>Later I sat with the form and a cup of tea that had gone cold. I kept wanting the last space to explain the first two. I changed the heading to “What I still need to ask.” That version finally earned its place in the file.</p>
 <a href="case-file.html#ward">Return to End of Watch →</a></details></div></article><article class="entry" id="pencil-mark" data-author="Bill">
