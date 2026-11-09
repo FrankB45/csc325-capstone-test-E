@@ -126,3 +126,13 @@ summary { font-weight: 700; }
 .pin-list { padding-left: 24px; }
 .pin-list li { padding: 4px; }
 @media(max-width:700px){ .slip { grid-template-columns:1fr; } }
+
+.rail-tools { margin-top: 16px; }
+.rail-tools button { background: transparent; color: white; border: 1px solid #a9a1da; font: 12px var(--mono); }
+.rail-tools button[aria-pressed=true] { background: var(--yellow); color: var(--ink); }
+body.quiet { background: #f7f7fa; }
+.quiet .illustration, .quiet .print { display: none; }
+.quiet .folder-list, .quiet .profile, .quiet .evidence { grid-template-columns: 1fr; }
+.quiet .folder { max-width: 850px; }
+.quiet .folder-main { background: white; }
+.quiet .profile { gap: 0; }
