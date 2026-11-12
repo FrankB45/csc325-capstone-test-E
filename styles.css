@@ -107,3 +107,14 @@ details p { margin: 8px 0; }
 .controls [aria-pressed=true] { background: var(--pine); border-color: var(--pine); color: white; }
 .dispatch { border: 1px solid var(--line); border-left: 5px solid var(--ochre); display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 16px 22px; background: var(--linen); }
 .dispatch p { font-family: var(--serif); font-size: 23px; }
+
+@media print {
+  :root { --paper: white; --ink: black; --muted: #333; }
+  .wrap { width: 100%; }
+  nav, .actions, .skip, footer, .controls, .brief-form, .no-print { display: none; }
+  .brief-layout { display: block; }
+  .hero, .folder-head { display: block; }
+  .hero img, .folder-head img { max-height: 180px; }
+  .exhibit, .bio { break-inside: avoid; }
+  .sheet { border: 1px solid black; }
+}
