@@ -136,3 +136,13 @@ body.quiet { background: #f7f7fa; }
 .quiet .folder { max-width: 850px; }
 .quiet .folder-main { background: white; }
 .quiet .profile { gap: 0; }
+
+@media print {
+  .rail, .skip, .filters, .form-actions, .slip form, button, .breadcrumb { display: none !important; }
+  .shell { padding: 0; max-width: none; }
+  .slip, .profile { display: block; }
+  .illustration, .folder .print { max-width: 46mm; }
+  .folder .print { height: 37mm; }
+  .receipt,.evidence,.entry { break-inside: avoid; }
+  body { color: black; background: white; }
+}
