@@ -118,3 +118,14 @@ details p { margin: 8px 0; }
   .exhibit, .bio { break-inside: avoid; }
   .sheet { border: 1px solid black; }
 }
+
+.front-desk { background: #142e2b; color: #fff5dd; border-bottom: 5px solid #bd9455; margin: 0; }
+.front-desk .hero { padding-block: clamp(24px,4vw,52px); margin-block: 0; }
+.front-desk .intro .kicker, .front-desk h1 em { color: #e5c48a; }
+.front-desk .intro .deck, .front-desk figcaption { color: #e0dfcc; }
+.front-desk .cta { background: #edcf97; border-color: #edcf97; color: #142e2b; }
+.front-desk .cta:hover { background: #ffe5b4; }
+.front-desk .textlink:hover { color: #edcf97; }
+.front-desk figure img { border: 1px solid #536658; }
+.home-content .dispatch { margin-top: 24px; }
+@media print { .front-desk { background: white; color: black; } .front-desk :is(.kicker,.deck,figcaption,h1 em) { color: black; } }
